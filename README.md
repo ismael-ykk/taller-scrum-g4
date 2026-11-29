@@ -19,3 +19,5 @@ Equip: `gN` (canvieu-ho pel número del vostre equip)
 - [Dies per a la pròxima actuació](pantalles/03-dies-actuacio.md)
 - [Ús sense connexió](pantalles/01-us-sense-connexio.md)
 
+
+- [Indicar el motiu de l'absència](pantalles/06-motiu-absencia.md)
