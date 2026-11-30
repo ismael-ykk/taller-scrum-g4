@@ -22,3 +22,4 @@ Equip: `gN` (canvieu-ho pel número del vostre equip)
 
 - [Indicar el motiu de l'absència](pantalles/06-motiu-absencia.md)
 - [Perfil del músic](pantalles/10-perfil-music.md)
+- [Calendari mensual](pantalles/07-calendari.md)
